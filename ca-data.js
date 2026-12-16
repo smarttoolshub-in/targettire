@@ -1,219 +1,219 @@
 window.TARGETTIRE_CA_DATABASE = {
-  date: "14 November 2026",
-  bulletinTitle: "Daily Current Affairs — 14 November 2026",
+  date: "16 December 2026",
+  bulletinTitle: "Daily Current Affairs — 16 December 2026",
 
   points: [
-    "1. India observed Children's Day (Bal Divas) on 14 November 2026, commemorating the birth anniversary of independent India's first Prime Minister, Pandit Jawaharlal Nehru, emphasizing children's education and welfare. / भारत ने 14 नवंबर 2026 को स्वतंत्र भारत के पहले प्रधानमंत्री पंडित जवाहरलाल नेहरू की जयंती के रूप में बाल दिवस मनाया, जो बच्चों की शिक्षा और कल्याण पर जोर देता है।",
+    "1. India observes Vijay Diwas on 16 December 2026 to commemorate the historic victory of the Indian Armed Forces over Pakistan in the 1971 Indo-Pak War, which led to the liberation of Bangladesh. / भारत 1971 के भारत-पाक युद्ध में पाकिस्तान पर भारतीय सशस्त्र बलों की ऐतिहासिक जीत की स्मृति में 16 दिसंबर 2026 को विजय दिवस मना रहा है, जिसके परिणामस्वरूप बांग्लादेश का निर्माण हुआ।",
 
-    "2. World Diabetes Day was observed globally on 14 November 2026 with the theme “Breaking Barriers, Bridging Gaps” to raise awareness about diabetes prevention, early diagnosis, and management. / मधुमेह की रोकथाम, शुरुआती पहचान और प्रबंधन के बारे में जागरूकता बढ़ाने के लिए 14 नवंबर 2026 को “Breaking Barriers, Bridging Gaps” विषय के साथ विश्व मधुमेह दिवस दुनिया भर में मनाया गया।",
+    "2. The India–European Union Free Trade Agreement (FTA) is scheduled to be signed in Brussels on 16 December 2026, marking a landmark milestone in bilateral trade, market access, and economic cooperation. / भारत-यूरोपीय संघ (EU) मुक्त व्यापार समझौता (FTA) 16 दिसंबर 2026 को ब्रुसेल्स में हस्ताक्षरित होने के लिए निर्धारित है, जो द्विपक्षीय व्यापार, बाजार पहुंच और आर्थिक सहयोग में एक ऐतिहासिक मील का पत्थर है।",
 
-    "3. The Reserve Bank of India (RBI) announced that India’s Financial Inclusion Index (FI-Index) improved to 64.2 in March 2026, driven by rapid growth in banking and digital payments access. / भारतीय रिजर्व बैंक (RBI) ने घोषणा की कि बैंकिंग और डिजिटल भुगतान तक पहुंच में तेज वृद्धि के कारण मार्च 2026 में भारत का वित्तीय समावेशन सूचकांक (FI-Index) बढ़कर 64.2 हो गया है।",
+    "3. Following the conclusion of Kashi Tamil Sangamam 5.0 in Varanasi on 12 December 2026 under the theme “Thirukkural Payilvom – Thirukkural Abhyas Karen,” follow-up academic and cultural exchange programmes continue between Uttar Pradesh and Tamil Nadu. / 12 दिसंबर 2026 को वाराणसी में “Thirukkural Payilvom – Thirukkural Abhyas Karen” विषय के तहत काशी तमिल संगमम 5.0 के समापन के बाद उत्तर प्रदेश और तमिलनाडु के बीच शैक्षणिक और सांस्कृतिक आदान-प्रदान कार्यक्रम जारी हैं।",
 
-    "4. The Cabinet Committee on Economic Affairs approved the Green Energy Corridor Phase-III for grid integration of 20 GW of renewable energy across multiple states. / आर्थिक मामलों की मंत्रिमंडलीय समिति ने कई राज्यों में 20 GW अक्षय ऊर्जा के ग्रिड एकीकरण के लिए ग्रीन एनर्जी कॉरिडोर चरण-III को मंजूरी दी।",
+    "4. Preparatory activities are underway ahead of India's formal association with Horizon Europe—the European Union's €93.5 billion research and innovation programme—envisaged to commence in January 2027. / जनवरी 2027 से शुरू होने वाले यूरोपीय संघ के €93.5 अरब के अनुसंधान और नवाचार कार्यक्रम होराइजन यूरोप (Horizon Europe) के साथ भारत के औपचारिक जुड़ाव से पहले प्रारंभिक तैयारियां चल रही हैं।",
 
-    "5. The Ministry of Youth Affairs and Sports announced special financial support packages under the National Sports Development Fund (NSDF) to train elite athletes for upcoming international championships. / युवा मामले और खेल मंत्रालय ने आगामी अंतरराष्ट्रीय चैंपियनशिप के लिए कुलीन एथलीटों को प्रशिक्षित करने हेतु राष्ट्रीय खेल विकास निधि (NSDF) के तहत विशेष वित्तीय सहायता पैकेजों की घोषणा की।",
+    "5. Field outreach drives under the fifth edition of the Ministry of Rural Development's national gender campaign, 'Nayi Chetna – Pahal Badlav Ki' (Nayi Chetna 5.0), continue across rural blocks under DAY-NRLM toward its 23 December 2026 finale. / DAY-NRLM के तहत ग्रामीण विकास मंत्रालय के राष्ट्रीय लैंगिक अभियान 'नई चेतना – पहल बदलाव की' (नई चेतना 5.0) के पांचवें संस्करण के तहत ग्रामीण प्रखंडों में जागरूकता अभियान 23 दिसंबर 2026 के समापन की ओर बढ़ रहे हैं।",
 
-    "6. The Indian Space Research Organisation (ISRO) successfully launched its advanced Earth Observation Satellite EOS-09 from the Satish Dhawan Space Centre, Sriharikota. / भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा से अपने उन्नत पृथ्वी अवलोकन उपग्रह EOS-09 को सफलतापूर्वक लॉन्च किया।",
+    "6. Preparations are advancing across Indian Institutes of Technology (IITs) to introduce roughly 6,000 additional seats starting in 2027 in specialised courses covering robotics, artificial intelligence, and space technology. / 2027 से रोबोटिक्स, आर्टिफिशियल इंटेलिजेंस और अंतरिक्ष प्रौद्योगिकी से जुड़े विशेष पाठ्यक्रमों में लगभग 6,000 अतिरिक्त सीटें शुरू करने के लिए भारतीय प्रौद्योगिकी संस्थानों (IITs) में तैयारियां आगे बढ़ रही हैं।",
 
-    "7. India and ASEAN nations signed a new cooperation framework to strengthen cyber security, digital trade, and artificial intelligence governance across the region. / भारत और आसियान देशों ने इस क्षेत्र में साइबर सुरक्षा, डिजिटल व्यापार और कृत्रिम बुद्धिमत्ता शासन को मजबूत करने हेतु एक नए सहयोग फ्रेमवर्क पर हस्ताक्षर किए।",
+    "7. State-level implementation of the revised EPFO withdrawal norms—reducing the minimum EPF balance requirement to 10% and cutting the final-withdrawal waiting period to 2 months—continues to benefit subscribers across India. / संशोधित EPFO निकासी नियमों—न्यूनतम EPF शेष आवश्यकता को घटाकर 10% करने और अंतिम निकासी प्रतीक्षा अवधि को 2 महीने करने—के राज्य-स्तरीय कार्यान्वयन से देश भर के अंशधारकों को लाभ मिल रहा है।",
 
-    "8. The State Government of Karnataka officially notified a new protected wildlife sanctuary dedicated to the conservation of endangered blackbuck populations in the northern districts. / कर्नाटक राज्य सरकार ने उत्तरी जिलों में लुप्तप्राय काले हिरण (Blackbuck) आबादी के संरक्षण के लिए आधिकारिक रूप से एक नए संरक्षित वन्यजीव अभ्यारण्य को अधिसूचित किया।",
+    "8. Environmental conservation drives continue in Kerala's Wayanad district after it became India's first e-waste-free district in late November 2026, setting a model for local body electronic waste management. / नवंबर 2026 के अंत में भारत का पहला ई-कचरा मुक्त जिला बनने के बाद केरल के वायनाड जिले में पर्यावरण संरक्षण अभियान जारी हैं, जो स्थानीय निकायों के इलेक्ट्रॉनिक कचरा प्रबंधन के लिए एक आदर्श प्रस्तुत कर रहा है।",
 
-    "9. According to the latest global reports released in November 2026, India's rank in the Global Innovation Index rose to the 38th position due to a robust and expanding tech startup ecosystem. / नवंबर 2026 में जारी नवीनतम वैश्विक रिपोर्टों के अनुसार, मजबूत और बढ़ते तकनीकी स्टार्टअप पारिस्थितिकी तंत्र के कारण वैश्विक नवाचार सूचकांक (GII) में भारत की रैंक सुधरकर 38वें स्थान पर पहुंच गई है।",
+    "9. Cross-border rail connectivity initiatives between India and Nepal, including operations along the Ayodhya–Janakpur Saryu-Kamala Express corridor, continue to support religious tourism and bilateral people-to-people ties. / अयोध्या-जनकपुर सरयू-कमला एक्सप्रेस कॉरिडोर सहित भारत और नेपाल के बीच सीमा पार रेल संपर्क पहल धार्मिक पर्यटन और द्विपक्षीय जन-संपर्क को बढ़ावा दे रही हैं।",
 
-    "10. The Sahitya Akademi announced the winners of its prestigious Translation Awards for 2026, recognizing outstanding literary translations across major regional Indian languages. / साहित्य अकादमी ने प्रमुख क्षेत्रीय भारतीय भाषाओं में उत्कृष्ट साहित्यिक अनुवादों को मान्यता देते हुए अपने प्रतिष्ठित अनुवाद पुरस्कार 2026 के विजेताओं की घोषणा की।"
+    "10. Winter parliamentary proceedings in New Delhi continue with legislative discussions on key governance and electoral reform bills introduced during the December 2026 session. / दिसंबर 2026 सत्र के दौरान पेश किए गए प्रमुख शासन और चुनाव सुधार विधेयकों पर विधायी चर्चाओं के साथ नई दिल्ली में शीतकालीन संसदीय कार्यवाही जारी है।"
   ],
 
   quizList: [
     {
-      qEn: "1. What is the theme for World Diabetes Day 2026, observed on November 14?",
-      qHi: "1. 14 नवंबर को मनाए जाने वाले विश्व मधुमेह दिवस 2026 का विषय (Theme) क्या है?",
+      qEn: "1. India observes Vijay Diwas annually on 16 December to commemorate its historic military victory in which war?",
+      qHi: "1. भारत प्रतिवर्ष 16 दिसंबर को किस युद्ध में अपनी ऐतिहासिक सैन्य जीत की स्मृति में विजय दिवस मनाता है?",
       optionsEn: [
-        "Access to Diabetes Care",
-        "Breaking Barriers, Bridging Gaps",
-        "Education to Protect Tomorrow",
-        "Diabetes and Well-being"
+        "1962 Sino-Indian War",
+        "1965 Indo-Pak War",
+        "1971 Indo-Pak War",
+        "1999 Kargil War"
       ],
       optionsHi: [
-        "Access to Diabetes Care",
-        "Breaking Barriers, Bridging Gaps",
-        "Education to Protect Tomorrow",
-        "Diabetes and Well-being"
+        "1962 का भारत-चीन युद्ध",
+        "1965 का भारत-पाक युद्ध",
+        "1971 का भारत-पाक युद्ध (1971 Indo-Pak War)",
+        "1999 का कारगिल युद्ध"
+      ],
+      answer: 2,
+      expEn: "Vijay Diwas on 16 December commemorates the victory of the Indian Armed Forces over Pakistan in the 1971 war, which resulted in the creation of Bangladesh.",
+      expHi: "16 दिसंबर को विजय दिवस 1971 के युद्ध में पाकिस्तान पर भारतीय सशस्त्र बलों की जीत की स्मृति में मनाया जाता है, जिससे बांग्लादेश का निर्माण हुआ।"
+    },
+    {
+      qEn: "2. Where is the India–European Union Free Trade Agreement (FTA) scheduled to be signed on 16 December 2026?",
+      qHi: "2. 16 दिसंबर 2026 को भारत-यूरोपीय संघ मुक्त व्यापार समझौता (FTA) कहाँ हस्ताक्षरित होने के लिए निर्धारित है?",
+      optionsEn: [
+        "New Delhi",
+        "Brussels",
+        "Paris",
+        "Geneva"
+      ],
+      optionsHi: [
+        "नई दिल्ली",
+        "ब्रुसेल्स (Brussels)",
+        "पेरिस",
+        "जिनेवा"
       ],
       answer: 1,
-      expEn: "The theme for World Diabetes Day 2026 is “Breaking Barriers, Bridging Gaps.”",
-      expHi: "विश्व मधुमेह दिवस 2026 का विषय “Breaking Barriers, Bridging Gaps” है।"
+      expEn: "The India–EU Free Trade Agreement (FTA) is scheduled to be signed in Brussels on 16 December 2026.",
+      expHi: "भारत-EU मुक्त व्यापार समझौता (FTA) 16 दिसंबर 2026 को ब्रुसेल्स में हस्ताक्षरित होने के लिए निर्धारित है।"
     },
     {
-      qEn: "2. According to the RBI announcement, what was India's Financial Inclusion Index (FI-Index) score in March 2026?",
-      qHi: "2. RBI की घोषणा के अनुसार, मार्च 2026 में भारत का वित्तीय समावेशन सूचकांक (FI-Index) स्कोर कितना था?",
+      qEn: "3. Which district in Kerala became India's first e-waste-free district in late November 2026?",
+      qHi: "3. नवंबर 2026 के अंत में केरल का कौन सा जिला भारत का पहला ई-कचरा मुक्त जिला बना?",
       optionsEn: [
-        "60.1",
-        "62.4",
-        "64.2",
-        "66.8"
+        "Wayanad",
+        "Idukki",
+        "Kasaragod",
+        "Palakkad"
       ],
       optionsHi: [
-        "60.1",
-        "62.4",
-        "64.2",
-        "66.8"
-      ],
-      answer: 2,
-      expEn: "India's FI-Index improved to 64.2 in March 2026.",
-      expHi: "मार्च 2026 में भारत का FI-Index बढ़कर 64.2 हो गया।"
-    },
-    {
-      qEn: "3. Which satellite was successfully launched by ISRO from the Satish Dhawan Space Centre recently?",
-      qHi: "3. हाल ही में ISRO द्वारा सतीश धवन अंतरिक्ष केंद्र से कौन सा उपग्रह सफलतापूर्वक लॉन्च किया गया?",
-      optionsEn: [
-        "EOS-07",
-        "EOS-08",
-        "EOS-09",
-        "RISAT-2BR2"
-      ],
-      optionsHi: [
-        "EOS-07",
-        "EOS-08",
-        "EOS-09",
-        "RISAT-2BR2"
-      ],
-      answer: 2,
-      expEn: "ISRO successfully launched the advanced Earth Observation Satellite EOS-09.",
-      expHi: "ISRO ने उन्नत पृथ्वी अवलोकन उपग्रह EOS-09 को सफलतापूर्वक लॉन्च किया।"
-    },
-    {
-      qEn: "4. What is India's rank in the Global Innovation Index as per the November 2026 reports?",
-      qHi: "4. नवंबर 2026 की रिपोर्ट के अनुसार वैश्विक नवाचार सूचकांक (Global Innovation Index) में भारत की रैंक क्या है?",
-      optionsEn: [
-        "35th",
-        "38th",
-        "42nd",
-        "46th"
-      ],
-      optionsHi: [
-        "35वीं",
-        "38वीं",
-        "42वीं",
-        "46वीं"
-      ],
-      answer: 1,
-      expEn: "India's rank in the Global Innovation Index rose to the 38th position.",
-      expHi: "वैश्विक नवाचार सूचकांक में भारत की रैंक सुधरकर 38वें स्थान पर पहुंच गई।"
-    },
-    {
-      qEn: "5. Children's Day is celebrated in India on November 14 to commemorate the birth anniversary of whom?",
-      qHi: "5. भारत में 14 नवंबर को बाल दिवस किसकी जयंती के उपलक्ष्य में मनाया जाता है?",
-      optionsEn: [
-        "Mahatma Gandhi",
-        "Sardar Vallabhbhai Patel",
-        "Pandit Jawaharlal Nehru",
-        "Subhas Chandra Bose"
-      ],
-      optionsHi: [
-        "महात्मा गांधी",
-        "सरदार वल्लभभाई पटेल",
-        "पंडित जवाहरलाल नेहरू",
-        "सुभाष चंद्र बोस"
-      ],
-      answer: 2,
-      expEn: "Children's Day marks the birth anniversary of independent India's first Prime Minister, Pandit Jawaharlal Nehru.",
-      expHi: "बाल दिवस स्वतंत्र भारत के पहले प्रधानमंत्री पंडित जवाहरलाल नेहरू की जयंती को चिह्नित करता है।"
-    },
-    {
-      qEn: "6. The Cabinet approved Green Energy Corridor Phase-III for grid integration of how much renewable energy?",
-      qHi: "6. मंत्रिमंडल ने कितने गीगावॉट (GW) अक्षय ऊर्जा के ग्रिड एकीकरण के लिए ग्रीन एनर्जी कॉरिडोर चरण-III को मंजूरी दी?",
-      optionsEn: [
-        "10 GW",
-        "15 GW",
-        "20 GW",
-        "25 GW"
-      ],
-      optionsHi: [
-        "10 GW",
-        "15 GW",
-        "20 GW",
-        "25 GW"
-      ],
-      answer: 2,
-      expEn: "The Phase-III targets grid integration of 20 GW of renewable energy.",
-      expHi: "चरण-III का लक्ष्य 20 GW अक्षय ऊर्जा का ग्रिड एकीकरण करना है।"
-    },
-    {
-      qEn: "7. Which state government notified a new protected area for blackbuck conservation in its northern districts?",
-      qHi: "7. किस राज्य सरकार ने अपने उत्तरी जिलों में काले हिरण के संरक्षण के लिए एक नए संरक्षित क्षेत्र को अधिसूचित किया?",
-      optionsEn: [
-        "Maharashtra",
-        "Karnataka",
-        "Andhra Pradesh",
-        "Rajasthan"
-      ],
-      optionsHi: [
-        "महाराष्ट्र",
-        "कर्नाटक",
-        "आंध्र प्रदेश",
-        "राजस्थान"
-      ],
-      answer: 1,
-      expEn: "The State Government of Karnataka notified the protected area for blackbuck conservation.",
-      expHi: "कर्नाटक राज्य सरकार ने काले हिरण के संरक्षण के लिए संरक्षित क्षेत्र को अधिसूचित किया।"
-    },
-    {
-      qEn: "8. India and ASEAN signed a cooperation framework to strengthen which of the following areas?",
-      qHi: "8. भारत और आसियान ने निम्नलिखित में से किस क्षेत्र को मजबूत करने के लिए एक सहयोग फ्रेमवर्क पर हस्ताक्षर किए?",
-      optionsEn: [
-        "Cyber security, digital trade, and AI governance",
-        "Heavy manufacturing and mining exports",
-        "Traditional medicine exchange only",
-        "Railway freight corridors"
-      ],
-      optionsHi: [
-        "साइबर सुरक्षा, डिजिटल व्यापार और AI गवर्नेंस",
-        "भारी विनिर्माण और खनन निर्यात",
-        "केवल पारंपरिक चिकित्सा आदान-प्रदान",
-        "रेलवे फ्रेट कॉरिडोर"
+        "वायनाड (Wayanad)",
+        "इडुक्की",
+        "कासरगोड",
+        "पलक्कड़"
       ],
       answer: 0,
-      expEn: "The cooperation framework focuses on cyber security, digital trade, and artificial intelligence governance.",
-      expHi: "यह सहयोग फ्रेमवर्क साइबर सुरक्षा, डिजिटल व्यापार और कृत्रिम बुद्धिमत्ता शासन पर केंद्रित है।"
+      expEn: "Wayanad in Kerala was declared India's first e-waste-free district on 27 November 2026.",
+      expHi: "केरल के वायनाड को 27 नवंबर 2026 को भारत का पहला ई-कचरा मुक्त जिला घोषित किया गया था।"
     },
     {
-      qEn: "9. Under which fund did the Ministry of Youth Affairs and Sports announce special financial support for elite athletes?",
-      qHi: "9. युवा मामले और खेल मंत्रालय ने किस निधि के तहत कुलीन एथलीटों के लिए विशेष वित्तीय सहायता की घोषणा की?",
+      qEn: "4. Until which date does the 'Nayi Chetna – Pahal Badlav Ki' (Nayi Chetna 5.0) campaign run under DAY-NRLM?",
+      qHi: "4. DAY-NRLM के तहत 'नई चेतना – पहल बदलाव की' (नई चेतना 5.0) अभियान किस तारीख तक चलेगा?",
       optionsEn: [
-        "Prime Minister's National Relief Fund",
-        "National Sports Development Fund (NSDF)",
-        " Khelo India Athlete Reserve Fund",
-        "Olympic Gold Quest Fund"
+        "16 December 2026",
+        "20 December 2026",
+        "23 December 2026",
+        "31 December 2026"
       ],
       optionsHi: [
-        "प्रधानमंत्री राष्ट्रीय राहत कोष",
-        "राष्ट्रीय खेल विकास निधि (NSDF)",
-        "खेलो इंडिया एथलीट रिजर्व फंड",
-        "ओलंपिक गोल्ड क्वेस्ट फंड"
+        "16 दिसंबर 2026",
+        "20 दिसंबर 2026",
+        "23 दिसंबर 2026 (23 December 2026)",
+        "31 दिसंबर 2026"
       ],
-      answer: 1,
-      expEn: "Support packages were announced under the National Sports Development Fund (NSDF).",
-      expHi: "सहायता पैकेजों की घोषणा राष्ट्रीय खेल विकास निधि (NSDF) के तहत की गई।"
+      answer: 2,
+      expEn: "The Nayi Chetna 5.0 campaign runs from 25 November to 23 December 2026 under DAY-NRLM.",
+      expHi: "नई चेतना 5.0 अभियान DAY-NRLM के तहत 25 नवंबर से 23 दिसंबर 2026 तक चलेगा।"
     },
     {
-      qEn: "10. What is the primary purpose of the Sahitya Akademi Translation Awards?",
-      qHi: "10. साहित्य अकादमी अनुवाद पुरस्कारों का मुख्य उद्देश्य क्या है?",
+      qEn: "5. Under EPFO's revised rules, the minimum EPF balance requirement was reduced from 25% to what percentage?",
+      qHi: "5. EPFO के संशोधित नियमों के तहत न्यूनतम EPF शेष आवश्यकता को 25% से घटाकर कितने प्रतिशत किया गया है?",
       optionsEn: [
-        "Honoring translation of scientific journals",
-        "Recognizing outstanding literary translations across major Indian languages",
-        "Promoting English books globally",
-        "Funding regional printing presses"
+        "5%",
+        "10%",
+        "15%",
+        "20%"
       ],
       optionsHi: [
-        "वैज्ञानिक पत्रिकाओं के अनुवाद का सम्मान करना",
-        "प्रमुख भारतीय भाषाओं में उत्कृष्ट साहित्यिक अनुवादों को मान्यता देना",
-        "वैश्विक स्तर पर अंग्रेजी पुस्तकों को बढ़ावा देना",
-        "क्षेत्रीय प्रिंटिंग प्रेस को वित्त पोषित करना"
+        "5%",
+        "10%",
+        "15%",
+        "20%"
       ],
       answer: 1,
-      expEn: "The awards recognize outstanding literary translations across major Indian languages.",
-      expHi: "ये पुरस्कार प्रमुख भारतीय भाषाओं में उत्कृष्ट साहित्यिक अनुवादों को मान्यता देते हैं।"
+      expEn: "EPFO reduced the minimum EPF balance requirement from 25% to 10% and shortened the final-withdrawal waiting period to 2 months.",
+      expHi: "EPFO ने न्यूनतम EPF शेष आवश्यकता 25% से घटाकर 10% और अंतिम निकासी प्रतीक्षा अवधि घटाकर 2 महीने कर दी है।"
+    },
+    {
+      qEn: "6. India's formal association with which €93.5 billion EU research and innovation programme is envisaged to start in January 2027?",
+      qHi: "6. EU के किस €93.5 अरब के अनुसंधान और नवाचार कार्यक्रम के साथ भारत का औपचारिक जुड़ाव जनवरी 2027 में शुरू होने की उम्मीद है?",
+      optionsEn: [
+        "Erasmus+",
+        "Horizon Europe",
+        "Copernicus",
+        "Galileo"
+      ],
+      optionsHi: [
+        "इरास्मस+",
+        "होराइजन यूरोप (Horizon Europe)",
+        "कोपरनिकस",
+        "गैलीलियो"
+      ],
+      answer: 1,
+      expEn: "India's formal association with the EU's €93.5 billion Horizon Europe programme is envisaged to begin in January 2027.",
+      expHi: "EU के €93.5 अरब के होराइजन यूरोप कार्यक्रम के साथ भारत का औपचारिक जुड़ाव जनवरी 2027 में शुरू होने की उम्मीद है।"
+    },
+    {
+      qEn: "7. Which cross-border train connects Ayodhya in Uttar Pradesh with Janakpur in Nepal?",
+      qHi: "7. उत्तर प्रदेश के अयोध्या को नेपाल के जनकपुर से कौन सी सीमा पार ट्रेन जोड़ती है?",
+      optionsEn: [
+        "Saryu-Kamala Express",
+        "Maitree Express",
+        "Bandhan Express",
+        "Samjhauta Express"
+      ],
+      optionsHi: [
+        "सरयू-कमला एक्सप्रेस (Saryu-Kamala Express)",
+        "मैत्री एक्सप्रेस",
+        "बंधन एक्सप्रेस",
+        "समझौता एक्सप्रेस"
+      ],
+      answer: 0,
+      expEn: "The Saryu-Kamala Express links Ayodhya in Uttar Pradesh with Janakpur in Nepal.",
+      expHi: "सरयू-कमला एक्सप्रेस उत्तर प्रदेश के अयोध्या को नेपाल के जनकपुर से जोड़ती है।"
+    },
+    {
+      qEn: "8. Kashi Tamil Sangamam 5.0 concluded in Varanasi on 12 December 2026 under which theme?",
+      qHi: "8. वाराणसी में काशी तमिल संगमम 5.0, 12 दिसंबर 2026 को किस विषय के तहत संपन्न हुआ?",
+      optionsEn: [
+        "Thirukkural Payilvom – Thirukkural Abhyas Karen",
+        "Ek Bharat Shreshtha Bharat",
+        "Kashi to Rameshwaram Heritage",
+        "Tamil Classical Renaissance"
+      ],
+      optionsHi: [
+        "Thirukkural Payilvom – Thirukkural Abhyas Karen",
+        "एक भारत श्रेष्ठ भारत",
+        "काशी से रामेश्वरम विरासत",
+        "तमिल शास्त्रीय पुनर्जागरण"
+      ],
+      answer: 0,
+      expEn: "Kashi Tamil Sangamam 5.0 was held from 28 November to 12 December 2026 under the theme “Thirukkural Payilvom – Thirukkural Abhyas Karen.”",
+      expHi: "काशी तमिल संगमम 5.0, 28 नवंबर से 12 दिसंबर 2026 तक “Thirukkural Payilvom – Thirukkural Abhyas Karen” विषय के तहत आयोजित हुआ।"
+    },
+    {
+      qEn: "9. Roughly how many seats are planned to be added across IITs starting in 2027 in robotics, AI, and space technology courses?",
+      qHi: "9. 2027 से रोबोटिक्स, AI और अंतरिक्ष प्रौद्योगिकी पाठ्यक्रमों में IITs में लगभग कितनी सीटें जोड़ने की योजना है?",
+      optionsEn: [
+        "3,000",
+        "4,500",
+        "6,000",
+        "8,500"
+      ],
+      optionsHi: [
+        "3,000",
+        "4,500",
+        "6,000",
+        "8,500"
+      ],
+      answer: 2,
+      expEn: "Around 6,000 seats are planned across IITs starting in 2027 in specialised courses covering robotics, AI, and space technology.",
+      expHi: "2027 से रोबोटिक्स, AI और अंतरिक्ष प्रौद्योगिकी के विशेष पाठ्यक्रमों में IITs में लगभग 6,000 सीटें जोड़ने की योजना है।"
+    },
+    {
+      qEn: "10. Vijay Diwas marks the anniversary of the historic surrender that led to the creation of which nation in 1971?",
+      qHi: "10. विजय दिवस उस ऐतिहासिक आत्मसमर्पण की वर्षगांठ का प्रतीक है जिसके कारण 1971 में किस राष्ट्र का निर्माण हुआ?",
+      optionsEn: [
+        "Sri Lanka",
+        "Bangladesh",
+        "Maldives",
+        "Bhutan"
+      ],
+      optionsHi: [
+        "श्रीलंका",
+        "बांग्लादेश (Bangladesh)",
+        "मालदीव",
+        "भूटान"
+      ],
+      answer: 1,
+      expEn: "The victory on 16 December 1971 led to the liberation and creation of Bangladesh.",
+      expHi: "16 दिसंबर 1971 की जीत के परिणामस्वरूप बांग्लादेश की मुक्ति और निर्माण हुआ।"
     }
   ]
 };
