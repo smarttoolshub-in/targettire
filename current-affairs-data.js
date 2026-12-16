@@ -8,7 +8,7 @@ window.currentAffairsData = {
         "en",
         "hi"
       ],
-      "updatedThrough": "2026-10-08",
+      "updatedThrough": "2026-11-30",
       "note": "Each month contains 10 bilingual reading lines followed by the monthly MCQs. The first 10 MCQs correspond directly to the 10 reading lines. Correct options are intentionally distributed across A/B/C/D positions.",
       "chapters": [
         {
@@ -3018,6 +3018,307 @@ window.currentAffairsData = {
               ],
               "answer": 2,
               "exp": "English: Andhra Pradesh received the first certificate.\nहिंदी: आंध्र प्रदेश को पहला प्रमाणपत्र मिला।"
+            }
+          ]
+        },
+        {
+          "id": 711,
+          "title": "November 2026 Current Affairs",
+          "totalQuestions": 15,
+          "points": [
+            "English: ISRO's GSLV-F18 mission placed the NVS-03 navigation satellite in orbit; NVS-03 is the third satellite in the next-generation NavIC series.\nहिंदी: ISRO के GSLV-F18 मिशन ने NVS-03 नेविगेशन उपग्रह को कक्षा में स्थापित किया; NVS-03 नई पीढ़ी की NavIC श्रृंखला का तीसरा उपग्रह है।",
+            "English: The Union Cabinet approved VISTAR, a scheme to build a real-time, AI-ready official statistics system for 2026-27 to 2030-31.\nहिंदी: केंद्रीय मंत्रिमंडल ने 2026-27 से 2030-31 तक वास्तविक समय पर काम करने वाली AI-ready आधिकारिक सांख्यिकी प्रणाली के लिए VISTAR योजना को मंजूरी दी।",
+            "English: A Viability Gap Funding scheme was approved for 92 GWh of grid-scale energy storage.\nहिंदी: ग्रिड-स्तरीय ऊर्जा भंडारण की 92 GWh क्षमता के लिए Viability Gap Funding योजना को मंजूरी दी गई।",
+            "English: The Cabinet approved a ₹2,814 crore Capex Support Scheme for critical mineral processing, focusing on lithium and nickel.\nहिंदी: मंत्रिमंडल ने लिथियम और निकेल पर ध्यान देते हुए महत्वपूर्ण खनिज प्रसंस्करण के लिए ₹2,814 करोड़ की Capex Support Scheme को मंजूरी दी।",
+            "English: Ashwini Vaishnaw launched the Semicon 2.0 web application portal and announced 12 approved applicants under the Electronics Components Manufacturing Scheme.\nहिंदी: अश्विनी वैष्णव ने Semicon 2.0 वेब एप्लिकेशन पोर्टल लॉन्च किया और Electronics Components Manufacturing Scheme के तहत 12 स्वीकृत आवेदकों की घोषणा की।",
+            "English: The Stand-Up India Scheme was continued for five years to support an additional 2.5 lakh women, SC and ST entrepreneurs.\nहिंदी: अतिरिक्त 2.5 लाख महिला, SC और ST उद्यमियों को सहायता देने के लिए Stand-Up India Scheme को पाँच वर्ष तक जारी रखा गया।",
+            "English: The Yuge Yugeen Bharat Museum was approved at an estimated cost of ₹3,230 crore at the North and South Block Complex in New Delhi.\nहिंदी: नई दिल्ली के नॉर्थ और साउथ ब्लॉक परिसर में ₹3,230 करोड़ की अनुमानित लागत से Yuge Yugeen Bharat Museum को मंजूरी दी गई।",
+            "English: India's real GDP grew by an estimated 7.9% in the second quarter (July-September) of FY 2026-27.\nहिंदी: वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत की वास्तविक GDP वृद्धि अनुमानित 7.9% रही।",
+            "English: Projects worth about ₹34,470 crore were launched in Vaishali, Bihar, and the six-lane Dargah-Bidupur cable bridge over the Ganga was dedicated as Nitish Setu.\nहिंदी: बिहार के वैशाली में लगभग ₹34,470 करोड़ की परियोजनाओं की शुरुआत हुई और गंगा पर बने छह-लेन वाले दरगाह-बिदुपुर केबल पुल को 'नीतीश सेतु' के रूप में समर्पित किया गया।",
+            "English: The Swachh Survekshan 2025-26 covered 4,751 cities.\nहिंदी: स्वच्छ सर्वेक्षण 2025-26 में 4,751 शहर शामिल हुए।"
+          ],
+          "studyLines": [
+            "English: ISRO's GSLV-F18 mission placed the NVS-03 navigation satellite in orbit; NVS-03 is the third satellite in the next-generation NavIC series.\nहिंदी: ISRO के GSLV-F18 मिशन ने NVS-03 नेविगेशन उपग्रह को कक्षा में स्थापित किया; NVS-03 नई पीढ़ी की NavIC श्रृंखला का तीसरा उपग्रह है।",
+            "English: The Union Cabinet approved VISTAR, a scheme to build a real-time, AI-ready official statistics system for 2026-27 to 2030-31.\nहिंदी: केंद्रीय मंत्रिमंडल ने 2026-27 से 2030-31 तक वास्तविक समय पर काम करने वाली AI-ready आधिकारिक सांख्यिकी प्रणाली के लिए VISTAR योजना को मंजूरी दी।",
+            "English: A Viability Gap Funding scheme was approved for 92 GWh of grid-scale energy storage.\nहिंदी: ग्रिड-स्तरीय ऊर्जा भंडारण की 92 GWh क्षमता के लिए Viability Gap Funding योजना को मंजूरी दी गई।",
+            "English: The Cabinet approved a ₹2,814 crore Capex Support Scheme for critical mineral processing, focusing on lithium and nickel.\nहिंदी: मंत्रिमंडल ने लिथियम और निकेल पर ध्यान देते हुए महत्वपूर्ण खनिज प्रसंस्करण के लिए ₹2,814 करोड़ की Capex Support Scheme को मंजूरी दी।",
+            "English: Ashwini Vaishnaw launched the Semicon 2.0 web application portal and announced 12 approved applicants under the Electronics Components Manufacturing Scheme.\nहिंदी: अश्विनी वैष्णव ने Semicon 2.0 वेब एप्लिकेशन पोर्टल लॉन्च किया और Electronics Components Manufacturing Scheme के तहत 12 स्वीकृत आवेदकों की घोषणा की।",
+            "English: The Stand-Up India Scheme was continued for five years to support an additional 2.5 lakh women, SC and ST entrepreneurs.\nहिंदी: अतिरिक्त 2.5 लाख महिला, SC और ST उद्यमियों को सहायता देने के लिए Stand-Up India Scheme को पाँच वर्ष तक जारी रखा गया।",
+            "English: The Yuge Yugeen Bharat Museum was approved at an estimated cost of ₹3,230 crore at the North and South Block Complex in New Delhi.\nहिंदी: नई दिल्ली के नॉर्थ और साउथ ब्लॉक परिसर में ₹3,230 करोड़ की अनुमानित लागत से Yuge Yugeen Bharat Museum को मंजूरी दी गई।",
+            "English: India's real GDP grew by an estimated 7.9% in the second quarter (July-September) of FY 2026-27.\nहिंदी: वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत की वास्तविक GDP वृद्धि अनुमानित 7.9% रही।",
+            "English: Projects worth about ₹34,470 crore were launched in Vaishali, Bihar, and the six-lane Dargah-Bidupur cable bridge over the Ganga was dedicated as Nitish Setu.\nहिंदी: बिहार के वैशाली में लगभग ₹34,470 करोड़ की परियोजनाओं की शुरुआत हुई और गंगा पर बने छह-लेन वाले दरगाह-बिदुपुर केबल पुल को 'नीतीश सेतु' के रूप में समर्पित किया गया।",
+            "English: The Swachh Survekshan 2025-26 covered 4,751 cities.\nहिंदी: स्वच्छ सर्वेक्षण 2025-26 में 4,751 शहर शामिल हुए।"
+          ],
+          "questions": [
+            {
+              "qEn": "Which satellite was placed in orbit by ISRO's GSLV-F18 mission?",
+              "qHi": "ISRO के GSLV-F18 मिशन ने किस उपग्रह को कक्षा में स्थापित किया?",
+              "optionsEn": [
+                "NVS-03",
+                "INSAT-3DS",
+                "Cartosat-3",
+                "EOS-06"
+              ],
+              "optionsHi": [
+                "NVS-03",
+                "INSAT-3DS",
+                "Cartosat-3",
+                "EOS-06"
+              ],
+              "answer": 0,
+              "exp": "English: GSLV-F18 placed the NVS-03 navigation satellite in orbit.\nहिंदी: GSLV-F18 ने NVS-03 नेविगेशन उपग्रह को कक्षा में स्थापित किया।"
+            },
+            {
+              "qEn": "What is the full form of VISTAR?",
+              "qHi": "VISTAR का पूरा नाम क्या है?",
+              "optionsEn": [
+                "Vision for Integrated Science and Technology Research",
+                "Viksit Bharat Initiative for Statistical Transformation, Analytics & Research",
+                "Village Infrastructure and Skill Training Action Report",
+                "Virtual Information System for Trade and Agriculture"
+              ],
+              "optionsHi": [
+                "Vision for Integrated Science and Technology Research",
+                "Viksit Bharat Initiative for Statistical Transformation, Analytics & Research",
+                "Village Infrastructure and Skill Training Action Report",
+                "Virtual Information System for Trade and Agriculture"
+              ],
+              "answer": 1,
+              "exp": "English: VISTAR stands for Viksit Bharat Initiative for Statistical Transformation, Analytics & Research.\nहिंदी: VISTAR का पूरा नाम Viksit Bharat Initiative for Statistical Transformation, Analytics & Research है।"
+            },
+            {
+              "qEn": "What grid-scale energy storage capacity is covered by the approved VGF scheme?",
+              "qHi": "स्वीकृत VGF योजना में ग्रिड-स्तरीय ऊर्जा भंडारण की कितनी क्षमता शामिल है?",
+              "optionsEn": [
+                "60 GWh",
+                "30 GWh",
+                "92 GWh",
+                "120 GWh"
+              ],
+              "optionsHi": [
+                "60 GWh",
+                "30 GWh",
+                "92 GWh",
+                "120 GWh"
+              ],
+              "answer": 2,
+              "exp": "English: The approved scheme supports 92 GWh of grid-scale energy storage.\nहिंदी: स्वीकृत योजना 92 GWh ग्रिड-स्तरीय ऊर्जा भंडारण को समर्थन देती है।"
+            },
+            {
+              "qEn": "The critical mineral processing support scheme focuses on which minerals?",
+              "qHi": "महत्वपूर्ण खनिज प्रसंस्करण सहायता योजना किन खनिजों पर केंद्रित है?",
+              "optionsEn": [
+                "Gold and silver",
+                "Copper and zinc",
+                "Cobalt and graphite",
+                "Lithium and nickel"
+              ],
+              "optionsHi": [
+                "सोना और चाँदी",
+                "तांबा और जस्ता",
+                "कोबाल्ट और ग्रेफाइट",
+                "लिथियम और निकेल"
+              ],
+              "answer": 3,
+              "exp": "English: The scheme focuses on lithium and nickel processing.\nहिंदी: यह योजना लिथियम और निकेल के प्रसंस्करण पर केंद्रित है।"
+            },
+            {
+              "qEn": "Who launched the Semicon 2.0 web application portal?",
+              "qHi": "Semicon 2.0 वेब एप्लिकेशन पोर्टल किसने लॉन्च किया?",
+              "optionsEn": [
+                "Ashwini Vaishnaw",
+                "Piyush Goyal",
+                "Jitendra Singh",
+                "Nirmala Sitharaman"
+              ],
+              "optionsHi": [
+                "अश्विनी वैष्णव",
+                "पीयूष गोयल",
+                "जितेंद्र सिंह",
+                "निर्मला सीतारमण"
+              ],
+              "answer": 0,
+              "exp": "English: Ashwini Vaishnaw launched the Semicon 2.0 web application portal.\nहिंदी: अश्विनी वैष्णव ने Semicon 2.0 वेब एप्लिकेशन पोर्टल लॉन्च किया।"
+            },
+            {
+              "qEn": "For how many additional entrepreneurs was the Stand-Up India Scheme continued?",
+              "qHi": "Stand-Up India Scheme को कितने अतिरिक्त उद्यमियों की सहायता के लिए जारी रखा गया?",
+              "optionsEn": [
+                "1 lakh",
+                "2.5 lakh",
+                "5 lakh",
+                "10 lakh"
+              ],
+              "optionsHi": [
+                "1 लाख",
+                "2.5 लाख",
+                "5 लाख",
+                "10 लाख"
+              ],
+              "answer": 1,
+              "exp": "English: The continuation aims to support an additional 2.5 lakh women, SC and ST entrepreneurs.\nहिंदी: इसका उद्देश्य अतिरिक्त 2.5 लाख महिला, SC और ST उद्यमियों को सहायता देना है।"
+            },
+            {
+              "qEn": "What is the approved estimated cost of the Yuge Yugeen Bharat Museum?",
+              "qHi": "Yuge Yugeen Bharat Museum की स्वीकृत अनुमानित लागत कितनी है?",
+              "optionsEn": [
+                "₹1,230 crore",
+                "₹2,230 crore",
+                "₹3,230 crore",
+                "₹4,230 crore"
+              ],
+              "optionsHi": [
+                "₹1,230 करोड़",
+                "₹2,230 करोड़",
+                "₹3,230 करोड़",
+                "₹4,230 करोड़"
+              ],
+              "answer": 2,
+              "exp": "English: The museum was approved at an estimated cost of ₹3,230 crore.\nहिंदी: संग्रहालय को ₹3,230 करोड़ की अनुमानित लागत से मंजूरी दी गई।"
+            },
+            {
+              "qEn": "What was India's estimated real GDP growth in Q2 of FY 2026-27?",
+              "qHi": "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की अनुमानित वास्तविक GDP वृद्धि कितनी रही?",
+              "optionsEn": [
+                "6.5%",
+                "7.1%",
+                "8.2%",
+                "7.9%"
+              ],
+              "optionsHi": [
+                "6.5%",
+                "7.1%",
+                "8.2%",
+                "7.9%"
+              ],
+              "answer": 3,
+              "exp": "English: MoSPI estimated real GDP growth at 7.9% in Q2 of FY 2026-27.\nहिंदी: MoSPI ने वित्त वर्ष 2026-27 की दूसरी तिमाही में वास्तविक GDP वृद्धि 7.9% अनुमानित की।"
+            },
+            {
+              "qEn": "Nitish Setu is the name associated with which bridge in Bihar?",
+              "qHi": "बिहार में 'नीतीश सेतु' किस पुल का नाम है?",
+              "optionsEn": [
+                "Dargah-Bidupur cable bridge",
+                "Mahatma Gandhi Setu",
+                "Vikramshila Setu",
+                "Koilwar bridge"
+              ],
+              "optionsHi": [
+                "दरगाह-बिदुपुर केबल पुल",
+                "महात्मा गांधी सेतु",
+                "विक्रमशिला सेतु",
+                "कोईलवर पुल"
+              ],
+              "answer": 0,
+              "exp": "English: The six-lane Dargah-Bidupur cable bridge over the Ganga was dedicated as Nitish Setu.\nहिंदी: गंगा पर बने छह-लेन दरगाह-बिदुपुर केबल पुल को नीतीश सेतु नाम दिया गया।"
+            },
+            {
+              "qEn": "How many cities were covered by Swachh Survekshan 2025-26?",
+              "qHi": "स्वच्छ सर्वेक्षण 2025-26 में कितने शहर शामिल हुए?",
+              "optionsEn": [
+                "4,751",
+                "3,751",
+                "5,471",
+                "4,157"
+              ],
+              "optionsHi": [
+                "4,751",
+                "3,751",
+                "5,471",
+                "4,157"
+              ],
+              "answer": 1,
+              "exp": "English: Swachh Survekshan 2025-26 covered 4,751 cities.\nहिंदी: स्वच्छ सर्वेक्षण 2025-26 में 4,751 शहर शामिल हुए।"
+            },
+            {
+              "qEn": "Constitution Day in India is observed on which date?",
+              "qHi": "भारत में संविधान दिवस किस तारीख को मनाया जाता है?",
+              "optionsEn": [
+                "15 August",
+                "2 October",
+                "26 November",
+                "14 November"
+              ],
+              "optionsHi": [
+                "15 अगस्त",
+                "2 अक्टूबर",
+                "26 नवंबर",
+                "14 नवंबर"
+              ],
+              "answer": 2,
+              "exp": "English: Constitution Day is observed on 26 November.\nहिंदी: संविधान दिवस 26 नवंबर को मनाया जाता है।"
+            },
+            {
+              "qEn": "National Milk Day in India is observed on which date?",
+              "qHi": "भारत में राष्ट्रीय दुग्ध दिवस कब मनाया जाता है?",
+              "optionsEn": [
+                "26 November",
+                "1 June",
+                "5 June",
+                "1 November"
+              ],
+              "optionsHi": [
+                "26 नवंबर",
+                "1 जून",
+                "5 जून",
+                "1 नवंबर"
+              ],
+              "answer": 0,
+              "exp": "English: National Milk Day is observed on 26 November.\nहिंदी: राष्ट्रीय दुग्ध दिवस 26 नवंबर को मनाया जाता है।"
+            },
+            {
+              "qEn": "Children's Day in India is celebrated on which date?",
+              "qHi": "भारत में बाल दिवस किस तारीख को मनाया जाता है?",
+              "optionsEn": [
+                "5 September",
+                "14 November",
+                "20 November",
+                "26 November"
+              ],
+              "optionsHi": [
+                "5 सितंबर",
+                "14 नवंबर",
+                "20 नवंबर",
+                "26 नवंबर"
+              ],
+              "answer": 1,
+              "exp": "English: Children's Day in India is observed on 14 November.\nहिंदी: भारत में बाल दिवस 14 नवंबर को मनाया जाता है।"
+            },
+            {
+              "qEn": "World Fisheries Day is observed on which date?",
+              "qHi": "विश्व मत्स्य दिवस कब मनाया जाता है?",
+              "optionsEn": [
+                "19 November",
+                "20 November",
+                "22 November",
+                "21 November"
+              ],
+              "optionsHi": [
+                "19 नवंबर",
+                "20 नवंबर",
+                "22 नवंबर",
+                "21 नवंबर"
+              ],
+              "answer": 3,
+              "exp": "English: World Fisheries Day is observed on 21 November.\nहिंदी: विश्व मत्स्य दिवस 21 नवंबर को मनाया जाता है।"
+            },
+            {
+              "qEn": "World Toilet Day is observed on which date?",
+              "qHi": "विश्व शौचालय दिवस कब मनाया जाता है?",
+              "optionsEn": [
+                "19 November",
+                "21 November",
+                "24 November",
+                "26 November"
+              ],
+              "optionsHi": [
+                "19 नवंबर",
+                "21 नवंबर",
+                "24 नवंबर",
+                "26 नवंबर"
+              ],
+              "answer": 0,
+              "exp": "English: World Toilet Day is observed on 19 November.\nहिंदी: विश्व शौचालय दिवस 19 नवंबर को मनाया जाता है।"
             }
           ]
         }
